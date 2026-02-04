@@ -1,0 +1,19 @@
+<div class="container">
+  <div class="card">
+    <h3>Input Pembayaran IPL</h3>
+
+    <input type="text" id="nama" placeholder="Nama Warga">
+    <input type="number" id="jumlah" placeholder="Jumlah Bayar">
+    
+    <select id="metode">
+      <option value="Transfer">Transfer</option>
+      <option value="Cash">Cash</option>
+    </select>
+
+    <input type="file" id="bukti" accept="image/jpeg">
+    <button onclick="simpanPembayaran()">Simpan</button>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/pembayaran.js"></script>
